@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Mate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Interactive TaskMate</h1>
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter new task...">
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+        <p id="errorMsg"></p>
+        <div class="filters">
+            <button data-filter="all" class="filter-btn active">All</button>
+            <button data-filter="completed" class="filter-btn">Completed</button>
+            <button data-filter="pending" class="filter-btn">Pending</button>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
